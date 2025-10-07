@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scope Page</title>
+</head>
+<body>
+<script>
+    // Global Scope: In it variable are declared outside the Function
+
+    let a = 10;
+
+    function calculate(){
+        c = a+1;
+        document.write("Result: "+c)
+    }
+    calculate();
+
+    //Functional Scope: In it variable are declared inside the Function
+
+    function marks(){
+
+    let mark = 65;
+    let totalMarks = 100;
+    let totalPercentage = (mark/totalMarks)*100;
+    document.write("Student Percentage: "+totalPercentage)
+
+    }
+    marks();
+
+    //Block Scope
+
+    function blockScope() {
+    let mark = 65;
+    let totalMarks = 100;
+    let totalPercentage = (mark / totalMarks) * 100;
+    let grad;  // outer variable
+
+    if (totalPercentage > 90) {
+        grad = 'A+';
+    } else {
+        grad = 'F';
+    }
+    blockScope();
+    document.write("Student Grad: " + grad+"<br>");
+}
+
+    function number(number)
+    {
+        for(let i=1;i<number;i++){
+            document.write("Numbers: "+i)
+        }
+        document.write("End")
+    }
+    number(10);
+
+
+
+
+
+
+
+
+</script>
+
+</body>
+</html>

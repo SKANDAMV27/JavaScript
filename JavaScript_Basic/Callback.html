@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Call-Back</title>
+</head>
+<body>
+    <script>
+        //Call Back Function is an function which pass an argument of the another function
+
+
+    function add(a, b) {
+        let c = a + b;
+        console.log("Addition Of The Two Numbers A and B: " + c);
+        return c;
+    }
+
+    function sub(a, b) {
+        let c = a - b;
+        console.log("Subtraction Of The Two Numbers A and B: " + c);
+        return c;
+    }
+
+    function mul(a, b) {
+        let c = a * b;
+        console.log("Multiplication Of The Two Numbers A and B: " + c);
+        return c;
+    }
+
+    function total(a, b, callback) {
+        return callback(a, b); // callback function executes here
+    }
+
+    let a = 10;
+    let b = 5;
+
+    document.write("Result: " + total(a, b, add)+"<br>");
+    document.write("Result Of Substraction: "+total(a,b,sub)+"<br>");
+    document.write("Result of multiplication: "+total(a,b,mul)+"<br>")
+
+
+
+
+
+
+
+    function areaOfCircle(radius){
+
+        return 3.14*radius*radius
+    }
+
+    function areaOfTriangle(base,height){
+        return 0.5*base*height
+    }
+
+    function calculate(value,callback)
+    {
+        return callback(value);
+    }
+
+        document.write("Area Of The Circle:"+calculate(10,areaOfCircle)+"<br>")
+
+        document.write("Area Of Triangle: "+calculate([2,2],areaOfTriangle))
+
+
+
+    </script>
+
+
+
+
+
+</body>
+</html>

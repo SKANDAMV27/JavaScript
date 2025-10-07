@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scope Chain</title>
+</head>
+<body>
+    <script>
+        let a = 10; //Global Scope
+
+        function add(){// Function Scope
+        let b = 20;
+
+        function add2(){// Inner Function Scope
+        let c = 30;
+        document.write(a+b+c+"<br>")
+        }
+        add2();
+        }
+        add();
+
+
+
+        //Scope Chain
+
+        let name = "Skanda M V";
+
+        function age(){
+        let age = 22;
+
+        function eduction(){
+        let eduction = "BE(ISE)";
+        console.log("Name: "+name+"<br>");
+        console.log("Age: "+age+"<br>");
+        console.log("Eduction: "+eduction);
+
+        }
+
+        eduction();
+        }
+        age();
+
+
+        let area = "Bettamakki";
+
+        function address(){
+        let layout = "MahaLakshmi Layout";
+
+        function temperature(){
+        let temperature = 10;
+        if(temperature>=18){
+        console.log("Temperature temperature>=18"+temperature)
+        console.log("Perfect Temperature")
+        console.log(layout)
+        }
+        else{
+        console.log("Temperature is Less")
+        console.log(area)
+        }
+        }
+        temperature();
+        }
+        address();
+
+
+
+    </script>
+</body>
+</html>

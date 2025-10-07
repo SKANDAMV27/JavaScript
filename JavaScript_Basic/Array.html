@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+        let arr = [90,86,59,90,43,22,213,456,98,10]
+        for(let i=0;i<arr.length;i++){
+            console.log("Order: "+arr[i])
+        }
+
+        for (let i=arr.length-1;i>=0;i--){
+            console.log("Reverse Order: "+arr[i])
+        }
+
+        //for of
+
+        let arr1 = ["Skanda","Prat ham","Depravity","Marathi","Swamy"]
+
+        for(let x of arr1){
+            console.log("Name Of The Student: "+x)
+        }
+
+        // we can use push(): for add the element at the end of the array.
+        // unshift(): at the begin of the array element.
+        // pop(): for remove the element from the end of the array then it return.
+        // shift() : remove the element from the array by the beginning then it return
+        //splice(): split is used to remove the element from array my middle or required element
+        //  Syntax:
+<!--            splice(startingIndex,elementToDelete,Items)-->
+<!--            This is for remove splice(1,2)-->
+<!--            This is for add the element of the array(3,2,8)-->
+<!--            This is for replace the element from the array (1,2,9) Example 1 denoted as starting element,2 denoted as removing the element and 8 is add the element this is called as remove the 2 and add the 8-->
+
+        let arr2 = [90,30,78,65,34,72,72]
+        console.log(arr2)
+
+        console.log("Not Found Result: "+arr2.indexOf(100))
+
+        arr2.splice(2,1)
+        console.log("Add Element Element: "+arr2)
+
+        arr2.splice(2,1,10)
+        console.log("Replace Element: "+arr2)
+
+        let index =  arr2.indexOf(72)
+        console.log("Index Of Output: "+index)
+        console.log("Last Index Of Output: "+arr2.lastIndexOf(72))
+
+        console.log(arr2.includes(500))
+
+    </script>
+</body>
+</html>

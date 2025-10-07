@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Function</title>
+</head>
+<body>
+    <script>
+        function greeting(){
+            document.write("Hello Happy Dhasara"+"<br>")
+        }
+        greeting(); //This Is Function Calling
+
+        let a = 10;
+        let b = 20;
+        function add(){
+
+            let c;
+            c = a + b;
+            document.write("Addition Of Two Number: "+c+"<br>")
+        }
+        add(); //This is Function Calling
+
+        //Another Type Of Function
+
+        let cell = 5436;
+        let dell = 9891;
+
+        function addAnother(){
+
+            let e;
+            e = dell - cell;
+            return e;
+        }
+
+        let e = addAnother();
+        document.write("Another Type Of Function"+"<br>"+e+"<br>")
+
+
+        function addFunction(f,g){
+
+            let h;
+            h = f*g;
+            return h;
+        }
+
+        let f=10;
+        let g=1;
+        let h = addFunction(f,g)
+        document.write("Multiple of F and G Value: "+h)
+
+
+       function marks(studentMarks,studentTotalMarks){
+       let studentPercentage = (studentMarks / studentTotalMarks) * 100;
+       let studentGrade;
+
+       if (studentPercentage >= 90) {
+        studentGrade = 'A';
+        }
+        else if (studentPercentage >= 80) {
+        studentGrade = 'B';
+        }
+        else {
+        studentGrade = 'F';
+        }
+
+        document.write("Student Percentage: " + studentPercentage + "<br>");
+        document.write("Student Grade: " + studentGrade);
+        }
+        marks(90,100);
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

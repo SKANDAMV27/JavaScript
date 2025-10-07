@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditional Statement</title>
+</head>
+<body>
+
+<script>
+
+    let age = 35;
+
+    if(age>=18){
+        document.write("Login Successfully"+"<br>")
+    }
+    else{
+        document.write("Login Unsuccessfully")
+    }
+
+
+
+    //Switch Condition
+
+    let role = "developer";
+
+    switch(role){
+        case "developer":
+        document.write("Welcome Developer"+"<br>");
+        break;
+
+        case "Tester":
+        document.write("Welcome Tester");
+        break;
+
+        case "Tech Supporter":
+        document.write("Welcome Tech Supporter")
+        break;
+
+        case "HR":
+        document.write("Welcome HR")
+        break;
+
+        default:
+        document.write("Welcome")
+    }
+
+    //Turnery Operator
+
+    let age1 = 45;
+    let message;
+
+    message = age1>=35? "Allowed To Vote!":" No Allowed TO Vote!"
+    document.write("Candidate Can Be: "+message)
+
+    </script>
+
+</body>
+</html>

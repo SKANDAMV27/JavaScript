@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OOPs</title>
+</head>
+<body>
+    <script>
+
+        //JSON (Object Notation)
+
+        let a = {
+        //This is all Property/State
+            name : "wagoner",
+            model : 2007,
+            mileage : "20.5mph",
+
+        //This is all behavior
+
+        start : function(){
+            document.write("Wagoner Car Will Be Start"+"<br>");
+        },
+        stop : function(){
+            document.write("Wagoner Car Will Be Stop"+"<br>");
+        },
+        move : function(){
+            document.write("Wagoner Car Will Be MOVE"+"<br>");
+        }
+        };
+
+        document.write(a.name+"<br>")
+        document.write(a.model+"<br>")
+        document.write(a.mileage+"<br>")
+        a.start();
+        a.stop();
+        a.move();
+
+
+        //function as an Object
+        //First Class Citizen
+
+        function car(){
+            let b ={
+            name : "shift",
+            model : 2007,
+            price : "2.4l",
+        };
+        return b;
+        }
+        let object = car();
+        document.write("<b>"+"Used Cars Deal"+"<br>")
+        document.write("Car Name: "+object.name+"<br>")
+        document.write("Car Model: "+object.model+"<br>")
+        document.write("Car Selling Price: "+object.price+"<br>")
+
+
+        function add(a,b){
+            document.write("Addition Of Two Number")
+            document.write(a+b+"<br>")
+        }
+        add(10,20);
+        add(30,40);
+
+        let add2;
+        add2 = add;
+        add2(100,200)
+
+
+
+
+
+
+
+
+
+        //This is called as the Higher Order Function
+
+        function example(fun){
+            fun(300,200)
+        }
+
+        function sub(c,d){
+            e = c-d;
+            document.write("Substraction Of Two Number: "+e+"<br>")
+        }
+
+        example(sub);
+
+
+
+
+
+
+    </script>
+</body>
+</html>
